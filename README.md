@@ -24,6 +24,6 @@ Psalm exits with an error: the findings are the point of this repository.
 
 ## Not reported yet
 
-Checked with Psalm 7.51.1 and plugin 4.32.0 (the versions in `composer.lock`): `dump()`, exception messages, `Http::post()`, `Log::withContext()`, `Context::add()`, `$user->toArray()` and `$user->getAttribute('email')`. Each has a method in `Sinks.php`, so you can check whether a newer Psalm release covers it.
+Checked with Psalm 7.52.0 and plugin 4.33.0 (the versions in `composer.lock`): exception messages, `Http::post()`, `$user->toArray()` and `$user->getAttribute('email')`. Each has a method in `Sinks.php`, so you can check whether a newer Psalm release covers it.
 
 All data and URLs in this repository are fake.

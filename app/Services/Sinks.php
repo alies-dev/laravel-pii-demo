@@ -30,4 +30,5 @@ final class Sinks
     public function okHmac(User $user): void { Log::info('Login', ['h' => hash_hmac('sha256', $user->email, (string) config('app.key'))]); }
     public function okMask(User $user): void { Log::info('Login', ['e' => Pii::mask($user->email)]); }
     public function okEcho(User $user): void { echo e($user->email); }
+    public function ddHelper(User $user): never { dd($user->email); }
 }
